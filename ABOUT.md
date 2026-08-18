@@ -49,22 +49,3 @@ events, exactly what N-1 cannot see.
 The alpha sweep shows a sharp transition near alpha 1.15: above it cascades stay
 local, below it single failures can consume most of the grid. Operating margin is
 not a luxury - it is the distance from a phase transition.
-
-## Questions this project can answer
-
-1. Why DC power flow instead of full AC?
-   For high-voltage transmission, angle differences are small and voltage
-   magnitudes near nominal, so the linear approximation is accurate within a few
-   percent for flow studies - and it turns each cascade round into one linear
-   solve instead of an iterative AC solution that may not converge mid-collapse.
-
-2. Why does N-1 security not prevent blackouts?
-   N-1 guarantees survival of any single outage. Cascades that matter start from
-   two or more overlapping events (fault plus misoperation, two lines in a storm)
-   - the N-2 space is quadratically larger and not required by standards.
-
-3. What does the alpha sweep say about grid economics?
-   Capacity margin is expensive idle infrastructure. The sweep quantifies the
-   trade: below a critical margin, expected blackout size diverges. The knee of
-   the curve is the rational operating point.
-
